@@ -1,0 +1,40 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Uu]ser[Ss]ettings/
+
+# Arquivos de Solução e Projeto do VS/VSCode
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.db
+
+# Arquivos de SO
+.DS_Store
+Thumbs.db
+
+# --- SEGURANÇA E LICENÇAS ---
+# Nunca subir arquivos de licença ou ativação
+*.ulf
+*.alf
+*.new
+# Ignorar arquivos de cache de licença da Unity
+.utp/
+AssetStoreTools*
+
+# --- BUILD OUTPUT ---
+# Ignora a pasta onde geramos o executável Linux
+Builds/
